@@ -25,15 +25,15 @@ Hi, I'm Chengpei Wu. I am pursuing my Ph.D. at the Graduate School of Advanced S
 I also maintain a <a href="/blog/">personal research blog</a>, where I write about topics related to machine learning.
 
 ## News
-- [**12/2026**] Paper accepted by [ICLR 2027](https://iclr.cc/Conferences/2027).
+- [**12/2026**] One paper has been accepted by [ICLR 2027](https://iclr.cc/Conferences/2027).
 - [**03/2026**] Awarded the [JST BOOST Fellowship](https://www.jst.go.jp/jisedai/boost-s/index.html) (Next-Generation AI Fellow) at Hiroshima University.
-- [**08/2025**] Paper (co-authored) accepted by [IEEE Computational Intelligence Magazine](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10207).
-- [**04/2025**] Two papers (co-authored) accepted by [CVPR 2025](https://cvpr.thecvf.com/) and [IJCAI 2025](https://2025.ijcai.org/).
-- [**06/2024**] Paper accepted by [*IEEE Transactions on Cybernetics*](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?reload=true&punumber=6221036).
+- [**08/2025**] Two papers (co-authored) have been accepted by [IEEE Computational Intelligence Magazine](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10207).
+- [**04/2025**] Two papers (co-authored) have been accepted by [CVPR 2025](https://cvpr.thecvf.com/) and [IJCAI 2025](https://2025.ijcai.org/).
+- [**06/2024**] One paper has been accepted by [*IEEE Transactions on Cybernetics*](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?reload=true&punumber=6221036).
 - [**10/2023**] Awarded the National Scholarship for Graduate Students by the Chinese Ministry of Education.
-- [**07/2023**] Paper accepted by [*IEEE Transactions on Circuits and Systems I: Regular
+- [**07/2023**] One paper has been accepted by [*IEEE Transactions on Circuits and Systems I: Regular
   Papers*](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8919).
-- [**06/2023**] Paper accepted by [*IEEE International Conference on Systems, Man, and Cybernetics* (*SMC*) 2023](https://ieeesmc2023.org/).
+- [**06/2023**] One paper has been accepted by [*IEEE International Conference on Systems, Man, and Cybernetics* (*SMC*) 2023](https://ieeesmc2023.org/).
 
 ## Selected Publications {#publications}
 
