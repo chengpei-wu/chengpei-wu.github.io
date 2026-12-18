@@ -25,6 +25,7 @@ Hi, I'm Chengpei Wu. I am pursuing my Ph.D. at the Graduate School of Advanced S
 I also maintain a <a href="/blog/">personal research blog</a>, where I write about topics related to machine learning.
 
 ## News
+- [**12/2026**] Paper accepted by [ICLR 2027](https://iclr.cc/Conferences/2027).
 - [**03/2026**] Awarded the [JST BOOST Fellowship](https://www.jst.go.jp/jisedai/boost-s/index.html) (Next-Generation AI Fellow) at Hiroshima University.
 - [**08/2025**] Paper (co-authored) accepted by [IEEE Computational Intelligence Magazine](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10207).
 - [**04/2025**] Two papers (co-authored) accepted by [CVPR 2025](https://cvpr.thecvf.com/) and [IJCAI 2025](https://2025.ijcai.org/).
