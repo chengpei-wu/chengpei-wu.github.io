@@ -25,24 +25,22 @@ Hi, I'm Chengpei Wu. I am pursuing my Ph.D. at the Graduate School of Advanced S
 I also maintain a <a href="/blog/">personal research blog</a>, where I write about topics related to machine learning.
 
 ## News
-- [**12/2026**] One paper has been accepted by [ICLR 2027](https://iclr.cc/Conferences/2027).
+- [**12/2026**] One paper has been accepted by [ICLR 2027](https://arxiv.org/abs/2612.46091).
 - [**03/2026**] Awarded the [JST BOOST Fellowship](https://www.jst.go.jp/jisedai/boost-s/index.html) (Next-Generation AI Fellow) at Hiroshima University.
 - [**08/2025**] One paper has been accepted by [IEEE Computational Intelligence Magazine](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10207).
 - [**04/2025**] Two papers (co-authored) have been accepted by [CVPR 2025](https://cvpr.thecvf.com/) and [IJCAI 2025](https://2025.ijcai.org/).
 - [**06/2024**] One paper has been accepted by [*IEEE Transactions on Cybernetics*](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?reload=true&punumber=6221036).
 - [**10/2023**] Awarded the National Scholarship for Graduate Students by the Chinese Ministry of Education.
-- [**07/2023**] One paper has been accepted by [*IEEE Transactions on Circuits and Systems I: Regular
-  Papers*](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8919).
 
 ## Selected Publications {#publications}
 
-[1] **Chengpei Wu**, [Yang Lou](https://fylou.github.io/index.html), Junli Li, Lin Wang, Shengli Xie, and [Guanrong Chen](http://www.ee.cityu.edu.hk/~gchen/), "A Multitask Network Robustness Analysis System Based on the Graph Isomorphism Network." [*IEEE Transactions on Cybernetics (TCYB)*](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?reload=true&punumber=6221036).
+[1] **Chengpei Wu**, Lilin Zhang, and [Yang Lou](https://fylou.github.io/index.html), "Structural Neglect Matters: Overfitting and Its Mitigation in Graph Contrastive Learning
+," [*International Conference on Learning Representations (ICLR) 2027*].
 
-[2] **Chengpei Wu**, [Yang Lou](https://fylou.github.io/index.html), and Junli Li, "Pyramid Pooling-Based Local Profiles for Graph Classification," [*IEEE International Conference on Systems, Man, and Cybernetics* (*SMC*)](https://ieeesmc2023.org/), October 1-4, 2023, Maui, Hawaii, USA.
+[2] **Chengpei Wu**, [Yang Lou](https://fylou.github.io/index.html), Junli Li, Lin Wang, Shengli Xie, and [Guanrong Chen](http://www.ee.cityu.edu.hk/~gchen/), "A Multitask Network Robustness Analysis System Based on the Graph Isomorphism Network." [*IEEE Transactions on Cybernetics (TCYB)*](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?reload=true&punumber=6221036).
 
 [3] **Chengpei Wu**, [Yang Lou](https://fylou.github.io/index.html), Lin Wang, Junli Li, and [Guanrong Chen](http://www.ee.cityu.edu.hk/~gchen/), "SPP-CNN: An Efficient Framework for Network Robustness Prediction," [*IEEE Transactions on Circuits and Systems I: Regular Papers*](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8919), doi:10.1109/TCSI.2023.3296602.
 
-[4] [Yang Lou](https://fylou.github.io/index.html), **Chengpei Wu**, Junli Li, Lin Wang, and [Guanrong Chen](http://www.ee.cityu.edu.hk/~gchen/), "[Network Robustness Prediction: Influence of Training Data Distributions](https://ieeexplore.ieee.org/document/10130828)," [*IEEE Transactions on Neural Networks and Learning Systems*](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962385), doi:10.1109/TNNLS.2023.3269753.
 
 ## Honors and Awards {#honors}
 - Outstanding Graduate, Chengdu University (2021).
