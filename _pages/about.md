@@ -35,7 +35,7 @@ I also maintain a <a href="/blog/">personal research blog</a>, where I write abo
 ## Selected Publications {#publications}
 
 [1] **Chengpei Wu**, Lilin Zhang, and [Yang Lou](https://fylou.github.io/index.html), "Structural Neglect Matters: Overfitting and Its Mitigation in Graph Contrastive Learning
-," [*International Conference on Learning Representations (ICLR) 2027*].
+," [*International Conference on Learning Representations (ICLR) 2027*](https://iclr.cc/Conferences/2027).
 
 [2] **Chengpei Wu**, [Yang Lou](https://fylou.github.io/index.html), Junli Li, Lin Wang, Shengli Xie, and [Guanrong Chen](http://www.ee.cityu.edu.hk/~gchen/), "A Multitask Network Robustness Analysis System Based on the Graph Isomorphism Network." [*IEEE Transactions on Cybernetics (TCYB)*](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?reload=true&punumber=6221036).
 
